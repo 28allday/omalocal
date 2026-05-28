@@ -1,6 +1,7 @@
 work/
 vm/
 archlinux-*.iso
+omalocal-arch-*.iso
 omaterm-arch-*.iso
 *.ppm
 *.png
