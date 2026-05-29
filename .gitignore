@@ -5,3 +5,4 @@ omalocal-arch-*.iso
 omaterm-arch-*.iso
 *.ppm
 *.png
+build.log
