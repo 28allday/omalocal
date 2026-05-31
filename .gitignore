@@ -6,3 +6,4 @@ omaterm-arch-*.iso
 *.ppm
 *.png
 build.log
+build-*.log
