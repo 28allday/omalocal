@@ -840,7 +840,7 @@ Firewall already opens **53317/tcp+udp** for it. LocalSend on phones and the
 desktop discover this box on the LAN automatically.
 
 ```bash
-omarchy-send                           # the TUI (Devices / Transfers / Messages / Manage / Settings)
+omarchy-send                           # the TUI (Devices / Transfers / Manage / Messages / Settings)
 omarchy-send --alias "My Server"       # one-off alias override
 ```
 
@@ -1015,7 +1015,7 @@ Firewall already opens **53317/tcp+udp**.
 
 ```bash
 ls -la ~/Omarchy-Send/   # received files
-omarchy-send             # open the TUI (Devices / Transfers / Messages / Manage / Settings)
+omarchy-send             # open the TUI (Devices / Transfers / Manage / Messages / Settings)
 ```
 
 **Critical:** there is NO background receiver — omarchy-send only receives and is
