@@ -8,8 +8,11 @@ or `dd`) and you get a reproducible, minimal Arch server that's ready for
 self-hosting in minutes.
 
 > **Not affiliated with OMATERM or Once.** `omalocal` is an *ISO builder*. It
-> bundles and runs the official upstream installers; it does not vendor or fork
-> them.
+> bundles and runs the official upstream installers. The one exception: since
+> upstream OMATERM went Docker-only (2026-06), omalocal installs OMATERM from a
+> pinned fork ([`28allday/omaterm`](https://github.com/28allday/omaterm), branch
+> `native-frozen`) that preserves the native, host-level install. AI agents are
+> still pulled live from mise, so they stay current.
 
 ---
 
